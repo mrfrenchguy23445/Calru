@@ -1,5 +1,7 @@
 # Calru
 
+[![Build](https://github.com/mrfrenchguy23445/Calru/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mrfrenchguy23445/Calru/actions/workflows/ci.yml)
+
 Calru is a local-first financial workspace for estimating revenue, gross profit, margins, break-even sales, tax, and net profit. It is built with Flutter and shares one Dart codebase across desktop and mobile.
 
 ## Features
